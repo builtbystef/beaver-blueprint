@@ -11,7 +11,7 @@
   "dependencies": {
     "@base-ui/react": "1.9.0",
     "@mdxeditor/editor": "4.5.0",
-    "@xyflow/react": "13.0.2",
+    "@xyflow/react": "13.0.3",
     "elkjs": "0.12.1",
     "mermaid": "12.3.0",
     "react": "19.3.1",
